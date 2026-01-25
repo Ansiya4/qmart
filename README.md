@@ -8,7 +8,7 @@ A sophisticated, full-stack e-commerce application born from a passion for elega
 * **Shopping Cart:** Fully functional cart system for managing selected items.
 * **Order Tracking:** Seamless order placement and management.
 * **Admin Dashboard:** Comprehensive backend management for products, users, and categories.
-* **Responsive Design:** Beautifully styled using a luxury palette (Baby Pink, White, Black) and Bootstrap.
+* **Responsive Design:** Beautifully styled using a luxury palette and Bootstrap.
 
 ## 🛠️ Tech Stack
 * **Backend:** Python 3.12, Django

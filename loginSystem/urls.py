@@ -1,5 +1,5 @@
 from django.urls import path
-from . import views
+from . import views, google_auth
 
 urlpatterns = [
     path('',views.home,name='home'),
@@ -11,4 +11,6 @@ urlpatterns = [
     path('forgetpassword/', views.forgetpassword, name = 'forgetpassword'),
     path('resetpassword/', views.resetpassword, name = 'resetpassword'),
     path('dashboard/', views.dashboard, name = 'dashboard'),
+    path('accounts/google/login/', google_auth.google_login, name='google_login'),
+    path('accounts/google/callback/', google_auth.google_callback, name='google_callback'),
 ]

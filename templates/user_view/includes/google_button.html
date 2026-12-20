@@ -1,4 +1,3 @@
-{% if google_login_enabled %}
 <div class="col-md-12 mt-3 text-center">
     <div class="d-flex align-items-center my-2">
         <hr class="flex-grow-1"><span class="px-2 text-muted small">or</span><hr class="flex-grow-1">
@@ -13,5 +12,7 @@
         </svg>
         <span>Continue with Google</span>
     </a>
+    {% if not google_login_enabled %}
+    <small class="d-block text-muted mt-1">Google sign-in will work once the site owner adds the Google keys.</small>
+    {% endif %}
 </div>
-{% endif %}

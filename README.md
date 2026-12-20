@@ -24,6 +24,6 @@ A sophisticated, full-stack e-commerce application born from a passion for elega
    GOOGLE_CLIENT_ID=your-client-id.apps.googleusercontent.com
    GOOGLE_CLIENT_SECRET=your-client-secret
    ```
-4. Restart the server. A **Continue with Google** button appears on the login and register pages. It stays hidden while the keys are empty.
+4. Restart the server and click **Continue with Google** on the login or register page. (The button is always shown; until the keys are added it tells visitors Google sign-in isn't set up yet.)
 
 Anyone with a verified Google email can sign in. A new email gets a new account; an existing email logs into that same account. Blocked accounts are still refused, and admins land on the dashboard. Google-only accounts have no password until the user sets one with "forget password".

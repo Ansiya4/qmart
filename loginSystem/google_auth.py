@@ -12,6 +12,8 @@ Flow:
 Setup: create an OAuth client ID ("Web application") in Google Cloud Console,
 add  <your-site>/accounts/google/callback/  as an authorised redirect URI, and
 put GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in the .env file.
+The button always shows; without the keys it explains that Google sign-in
+is not set up yet.
 """
 
 import base64
@@ -52,7 +54,7 @@ def _redirect_uri(request):
 
 def google_login(request):
     if not google_enabled():
-        messages.info(request, 'Google sign-in is not available right now')
+        messages.info(request, 'Google sign-in is not set up yet. Please sign in with your email and password for now.')
         return redirect('login_view')
 
     state = secrets.token_urlsafe(32)
